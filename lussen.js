@@ -113,5 +113,75 @@ for (let i = 0; i < 51; i++) {
 
 console.log(`Het totaal van de getallen opgetelt van 1-50 is ${totaal}`);
 
+console.log("-----------------------------");
+
+// Opgave 11
+
+let spaargeld = 0
+let weekelijksSpaargeld = 15
+let totaalSparen = 100
+let wekenGespaard = 0
+
+while(spaargeld <= 100){
+    spaargeld = spaargeld + weekelijksSpaargeld
+    wekenGespaard++
+}
+
+console.log(`Het duurt ${wekenGespaard} weken om ${totaalSparen} te sparen`);
+
+console.log("---------------------------------");
+
+// Opgave 12
+
+let getalVerdubbelen = 1
+
+while(getalVerdubbelen < 1000){
+    getalVerdubbelen = getalVerdubbelen * 2
+    console.log(getalVerdubbelen);
+}
+
+// Opgave 13
+
+const pogingen = ["1234", "admin", "welkom", "geheim123", "test"];
+let k = 0
+
+while(k < pogingen.length){
+    if (pogingen[k] !== "geheim123" ) {
+        console.log(`Het wachtwoord ${pogingen[k]} is verkeerd!`);
+        k++
+    } else{
+        console.log(`Het wachtwoord ${pogingen[k]} is juist`);
+        break
+    }
+}
+
+console.log("---------------------------------");
+
+// Opgave 14
+
+let batterij = 20
+let minuten = 0
+
+while(batterij+15 < 100){
+    batterij += 15
+    minuten++
+}
+
+console.log(`Het duurde ${minuten} om tot ${batterij}% op te laden`);
+
+
+console.log("--------------------------");
+
+// Opgave 15
+console.log(3 ** 3);
+let macht = 0
+
+while ((3 ** macht) < 500) {
+    console.log(`3 tot de ${macht} is ${3 ** macht}`);
+    macht ++
+}
+
+
+
 
 
