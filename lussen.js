@@ -181,7 +181,76 @@ while ((3 ** macht) < 500) {
     macht ++
 }
 
+console.log("-----------------------");
+
+// Opgave 16
+
+for (let i = 0; i < 21; i++) {
+    if (i == 13) {
+        console.log("Ongeluksgetal Gevonden, ik stop!");
+        break
+    }
+}
+
+console.log("------------------");
+
+// Opgave 17
+
+for (let i = 1; i < 16; i++) {
+    if (i == 10){
+        continue
+    }
+    console.log(i);    
+}
+
+console.log("----------------------");
+
+// Opgave 18
+for (let i = 1; i < 101; i++) {
+    if(i % 7 == 0 && i % 3 == 0){
+        console.log(i);
+        break
+    }
+    
+}
+
+console.log("--------------------");
+
+// Opgave 19
+
+const cijfers = [12, -5, 8, -2, 10, 0, -9, 4];
+let positiefOpgeteld = 0
+
+for (let i = 0; i < cijfers.length; i++) {
+    if (cijfers[i] > 0) {
+        positiefOpgeteld = cijfers[i] + positiefOpgeteld
+        
+    } else if(cijfers[i] < 0 | cijfers[i] == 0){
+        continue
+    }
+}
+
+console.log(`Alle positieve getallen opgeteld is ${positiefOpgeteld}`);
 
 
+console.log("----------------------");
+
+
+// Opgave 20
+const bestellingen = [25, 60, 0, 120, -10, 45, 999, 30];
+let totaalBestelling = 0;
+
+for (let i = 0; i < bestellingen.length; i++){
+    
+    if(bestellingen[i] === 0 | bestellingen[i] < 0){
+        continue
+    } else if(bestellingen[i] === 999){
+        break
+    } else{
+        totaalBestelling = totaalBestelling + bestellingen[i]
+    }
+}
+
+console.log(`Het totaal bedrag van de bestelling is ${totaalBestelling}`);
 
 
